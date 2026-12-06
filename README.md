@@ -58,6 +58,8 @@ The goal is to transform transaction data into meaningful insights through data 
 
 ## Interactive Tableau Dashboard
 
+![Banking Fraud Detection Dashboard](tableaudashboard.png)
+
 [View the Banking Fraud Detection Dashboard on Tableau Public](https://public.tableau.com/app/profile/sravanthi.kanna/viz/Banking_Fraud_Detection_Dashboard/BankingOperationsPerformanceDashboard)
 
 ## Data Quality Analysis
